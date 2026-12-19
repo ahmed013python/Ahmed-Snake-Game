@@ -25,6 +25,10 @@ Python and Pygame.
 4. Eat apples to earn points.
 5. Avoid walls and your own body.
 
+
+https://github.com/user-attachments/assets/c281d88d-c96d-4a8b-8187-c205b5660d51
+
+
 ## Developer
 
 Created by Ahmed Hossam.
