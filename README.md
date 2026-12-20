@@ -1,3 +1,8 @@
+<img width="587" height="1020" alt="Screenshot 2026-12-20 122326" src="https://github.com/user-attachments/assets/b35c55f3-4b5d-4315-b060-4bfe246b93ac" />
+
+<img width="587" height="1001" alt="Screenshot 2026-12-20 122348" src="https://github.com/user-attachments/assets/f7d480b8-99c3-44d0-9694-15606d59bdb7" />
+
+
 # 🐍 Ahmed's Snake Game
 
 A cartoon-style Snake game made with
